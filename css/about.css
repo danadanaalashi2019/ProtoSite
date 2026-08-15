@@ -1,0 +1,318 @@
+/* ====== Container ====== */
+.about-content-container {
+    width: 100%;
+    max-width: 1200px;
+    margin: auto;
+    padding: 2rem 0;
+}
+
+/* ====== Sections ====== */
+section#about {
+    padding: 2rem 0;
+}
+
+/* ====== ProtoSite ====== */
+#about {
+    background: linear-gradient(180deg, #F8F9FA 0%, #FFFFFF 100%);
+}
+
+#about article {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 5% 0;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 4rem;
+    font-weight: normal;
+    margin-top: 3rem;
+    margin-bottom: 1rem;
+}
+
+.section-subtitle {
+    /* width: 600px; */
+    line-height: 25px;
+    color: #495057;
+}
+
+.about-content {
+    background: #fff;
+}
+
+.badge1,
+.badge3 {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: #f2f6ff;
+    color: #0066ff;
+    font-size: 14px;
+    padding: 6px 12px;
+    border-radius: 50px;
+    font-weight: 500;
+}
+
+.badge3 img {
+    width: 14px;
+}
+
+.badge2 {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: #1a1a2e1a;
+    color: #1a1a2e;
+    font-size: 14px;
+    padding: 6px 12px;
+    border-radius: 50px;
+    font-weight: 500;
+}
+
+.about-text {
+    display: flex;
+    flex-direction: column;
+    row-gap: 10px;
+}
+
+.heading {
+    font-size: 2rem;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    font-weight: 400;
+}
+
+.pa p {
+    font-size: 1rem;
+    /* width: 490px; */
+    margin-bottom: 10px;
+    color: #495057;
+    line-height: 23px;
+}
+
+.features-lists {
+    display: flex;
+    flex-direction: column;
+    row-gap: 10px;
+}
+
+.feature-list {
+    display: flex;
+    align-items: center;
+    column-gap: 5px;
+}
+
+/* ====== Driven by Excellence ====== */
+#excellence {
+    background: #F8F9FA;
+    padding-left: 3%;
+    padding-top: 5%;
+    padding-bottom: 5%;
+    margin-bottom: 3%;
+}
+
+#excellence article h1 {
+    margin: 1.2rem 0;
+    font-weight: normal;
+}
+
+#excellence article p {
+    color: #495057;
+}
+
+.desc {
+    margin-bottom: 1.5rem;
+}
+
+.excellence-items {
+    display: flex;
+    flex-direction: column;
+    row-gap: 15px;
+}
+
+.excellence-item {
+    display: flex;
+    align-items: center;
+    column-gap: 16px;
+}
+
+.excellence-item-details article {
+    display: flex;
+    flex-direction: column;
+    row-gap: 10px;
+}
+
+.excellence-item-number {
+    padding: 8px 13px;
+    background: #0066FF;
+    color: #fff;
+    border-radius: 10px;
+}
+
+/* ====== Meet the Experts ====== */
+#experts {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    row-gap: 10px;
+}
+
+#experts h2 {
+    font-size: 2.5rem;
+    font-weight: normal;
+    margin-bottom: 1rem;
+}
+
+#experts p {
+    margin-bottom: 2rem;
+}
+
+.experts {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    justify-content: center;
+    margin-bottom: 5rem;
+}
+
+.expert {
+    background: linear-gradient(180deg, #F8F9FA 0%, #FFFFFF 100%);
+    /* width: 20%; */
+    flex: 1 1 220px;
+    max-width: 300px;
+    padding: 2rem;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+.expert:hover {
+    transform: translateY(-5px);
+    transition: all 0.3s ease;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.expert h2 {
+    font-size: 2rem;
+    color: #0066FF;
+    font-weight: normal;
+    margin-bottom: 0.5rem;
+}
+
+.expert p {
+    color: #555;
+}
+
+/* ====== Join Team ====== */
+.join-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    row-gap: 20px;
+    padding: 6% 0;
+    background: linear-gradient(to bottom, #0b0d26 0%, #232b55 100%);
+    color: white;
+}
+
+.join-section h2 {
+    font-size: 2rem;
+    font-weight: 600;
+}
+
+.join-section p {
+    font-size: 1rem;
+    margin-bottom: 1rem;
+    color: #d1d1d1;
+}
+
+.join-section button {
+    background-color: white;
+    color: #0b0d26;
+    font-size: 1rem;
+    font-weight: 500;
+    padding: 14px 40px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 1024px) {
+
+    /* ====== ProtoSite ====== */
+    .section-title {
+        font-size: 2.5rem;
+    }
+
+    .section-subtitle {
+        width: 100%;
+        padding: 0 20px;
+    }
+
+    .about-content-container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    h2.heading {
+        text-align: center;
+    }
+
+    .pa p {
+        text-align: center;
+        padding: 0 10px;
+
+    }
+
+    .features-lists {
+        margin: auto;
+    }
+
+    /* ====== Driven by Excellence ====== */
+    #excellence {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #excellence article h1,
+    .desc {
+        text-align: center;
+    }
+
+    #excellence article p.desc {
+        padding: 0 10px;
+    }
+
+    /* ====== Meet the Experts ====== */
+    .expert {
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+        width: 100%;
+        margin: 0 7%;
+    }
+
+    #experts p {
+        text-align: center;
+        line-height: 20px;
+        padding: 0 10px;
+    }
+
+    /* ====== Join Team ====== */
+    .join-section {
+        row-gap: 10px;
+    }
+
+    .join-section h2 {
+        font-size: 1.6rem;
+    }
+
+    .join-section p {
+        line-height: 20px;
+    }
+}

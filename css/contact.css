@@ -1,0 +1,368 @@
+.contact-header {
+    padding: 5% 0;
+    margin: 0 auto;
+    background: linear-gradient(180deg, #f8f9fa 0%, #ffffff 100%);
+}
+
+.contact-header article {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    row-gap: 10px;
+}
+
+.contact-header h1 {
+    font-size: 3rem;
+    font-weight: 400;
+    margin-bottom: 10px;
+    /* margin-top: 5%; */
+}
+
+.contact-header p {
+    color: #4b5563;
+    font-size: 1.2rem;
+}
+
+.contact-body {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 32px;
+    flex-wrap: wrap;
+    /* max-width: 1180px; */
+    padding: 0 5%;
+}
+
+.contact-form {
+    background-color: white;
+    padding: 34px;
+    border-radius: 16px;
+}
+
+.contact-info {
+    display: flex;
+    flex-direction: column;
+    row-gap: 10px;
+    flex: 1;
+    min-width: 350px;
+}
+
+.contact-info h2 {
+    font-size: 1.5rem;
+    margin-bottom: 5px;
+    font-weight: normal;
+}
+
+.contact-info>p {
+    color: #4b5563;
+    margin-bottom: 30px;
+    line-height: 24px;
+}
+
+.info-item {
+    margin-bottom: 25px;
+    display: flex;
+    align-items: center;
+    column-gap: 16px;
+}
+
+.info-item-details {
+    display: flex;
+    flex-direction: column;
+    row-gap: 5px;
+}
+
+.icon {
+    color: #1d4ed8;
+    background: #0066ff1a;
+    padding: 8px 10px;
+    border-radius: 12px;
+}
+
+.icon img {
+    width: 20px;
+}
+
+.detail-label {
+    font-weight: 600;
+    font-size: 15px;
+    margin-bottom: 2px;
+}
+
+.detail-value {
+    color: #4b5563;
+    line-height: 1.4;
+}
+
+.office-hours {
+    background-color: #1d4ed8;
+    color: white;
+    padding: 20px;
+    border-radius: 16px;
+    font-size: 14px;
+}
+
+.office-hours h4 {
+    font-size: 16px;
+    font-weight: 400;
+    margin-bottom: 10px;
+}
+
+.office-hours p {
+    line-height: 20px;
+}
+
+.contact-form {
+    flex: 2;
+    max-width: 795px;
+    border: 1.81px solid #e5e7eb;
+}
+
+.form-completion {
+    display: flex;
+    justify-content: space-between;
+    text-align: left;
+    font-size: 1.2rem;
+    color: #4b5563;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #e5e7eb;
+    padding-bottom: 15px;
+}
+
+.form-completion .percentage {
+    font-weight: 400;
+    color: #1d4ed8;
+}
+
+.contact-form form {
+    gap: 20px;
+}
+
+.contact-form label {
+    font-weight: 600;
+    font-size: 0.9rem;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.contact-form label span {
+    color: #adb5bd;
+}
+
+.contact-form input:not([type="radio"]):not([type="checkbox"]):not([type="file"]),
+.contact-form textarea,
+.contact-form select {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    font-size: 16px;
+    transition: border-color 0.3s;
+    background: #f8f9fa;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus,
+.contact-form select:focus {
+    border-color: #3b82f6;
+    outline: none;
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+.char-count {
+    text-align: right;
+    font-size: 12px;
+    color: #4b5563;
+    margin-top: 5px;
+}
+
+.radio-options {
+    display: flex;
+    gap: 15px;
+    margin-top: 5px;
+}
+
+.radio-options label {
+    font-weight: 400;
+    cursor: pointer;
+    padding: 8px 15px;
+    border: 1px solid #e5e7eb;
+    border-radius: 5px;
+    transition: all 0.2s;
+    display: inline-block;
+}
+
+.radio-options input[type="radio"] {
+    display: none;
+}
+
+.radio-options input[type="radio"]:checked+label {
+    background-color: #f9fafb;
+    border-color: #3b82f6;
+    color: #1d4ed8;
+    font-weight: 600;
+}
+
+.file-upload-area {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    column-gap: 5px;
+    border: 2px dashed #e5e7eb;
+    border-radius: 5px;
+    padding: 40px 20px;
+    text-align: center;
+    cursor: pointer;
+    margin-top: 5px;
+    font-size: 14px;
+    color: #4b5563;
+    background-color: #f9fafb;
+}
+
+.upload-icon {
+    font-size: 20px;
+    display: block;
+}
+
+.terms {
+    font-size: 14px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    color: #4b5563;
+    display: flex;
+    align-items: center;
+    column-gap: 5px;
+}
+
+.terms span {
+    line-height: 1.4;
+}
+
+.btn-send {
+    width: 100%;
+    background-color: #1d4ed8;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 14px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: background-color 0.5s ease-in-out;
+}
+
+.btn-send:hover {
+    background: #138ada;
+}
+
+.file-upload-wrapper {
+    position: relative;
+    display: block;
+}
+
+.hidden-file-input {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    cursor: pointer;
+    z-index: 10;
+}
+
+.file-upload-area {
+    height: 100px;
+}
+
+@media screen and (max-width: 1024px) {
+    .contact-body {
+        flex-direction: column;
+        align-items: center;
+        padding: 0 2%;
+    }
+
+    .contact-info {
+        width: 85%;
+    }
+
+    .contact-form {
+        margin-bottom: 10%;
+        width: 85%;
+        max-width: 900px;
+    }
+
+    .office-hours {
+        width: 350px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .contact-header h1 {
+        font-size: 2em;
+    }
+
+    .contact-header p {
+        padding: 0 10px;
+        font-size: 1rem;
+        line-height: 20px;
+        margin-bottom: 5%;
+    }
+
+    .contact-info {
+        margin: 0 5%;
+    }
+
+    .contact-form {
+        margin-bottom: 10%;
+    }
+}
+
+/* Additional responsive tweaks for mid and small screens */
+/* @media screen and (max-width: 900px) {
+    .contact-body {
+        flex-direction: column;
+        gap: 2rem;
+        padding: 0.8rem;
+    }
+
+    .contact-info,
+    .contact-form {
+        max-width: 960px;
+        margin: 0 auto;
+        box-sizing: border-box;
+    }
+
+    .contact-form {
+        padding: 20px;
+        margin-bottom: 2rem;
+    }
+
+    .office-hours {
+        width: 300px;
+    }
+} */
+
+@media screen and (max-width: 480px) {
+    .contact-header h1 {
+        font-size: 1.6rem;
+        margin-top: 12%;
+    }
+
+    .contact-header p {
+        padding: 0 12px;
+    }
+
+    .contact-form {
+        padding: 16px;
+        border-radius: 12px;
+        margin-bottom: 2rem;
+    }
+
+    .file-upload-area {
+        padding: 22px 12px;
+    }
+}

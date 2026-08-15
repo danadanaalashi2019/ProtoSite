@@ -22,7 +22,7 @@ This is ProtoSite website for Building Amazing Digital Experiences.
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/baselserhan/ProtoSite.git
+   git clone https://github.com/danadanaalashi2019/ProtoSite.git
    ```
 2. Open index.html file with live-server extension
 
